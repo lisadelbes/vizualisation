@@ -17,6 +17,9 @@ Le problème qui peut se poser est l’échange de cette clé de chiffrement qui
 On utilise les certificats pour permettre cet échange de clé (voir [Certificats et autorités de certification](#certificats-et-autorités-de-certification)).  
 ![Chiffrement symétrique](img/Chiffrement_symétrique.png "Chiffrement symétrique")
 
+#### Exemple HTTPS
+![Schéma HTTPS](img/HTTPS.png "Schéma HTTPS")
+
 ### Chiffrement par cryptographie asymétrique
 
 Les deux systèmes utilisent chacun, pour communiquer, deux clés différentes. L'une, la clé publique est utilisée pour chiffrer les messages envoyés, l'autre, la clé privée, pour déchiffrer les messages reçus. 
@@ -27,6 +30,9 @@ Quiconque souhaite lui envoyer un message confidentiel utilise la clé publique 
 
 Il peut donc être communiqué publiquement : la confidentialité du message original est garantie. Le destinataire, qui n'a communiqué à personne sa clé privée, est le seul à pouvoir, à l'aide de celle-ci, déchiffrer le message transmis pour reconstituer le message original.   
 ![Chiffrement asymétrique](img/Chiffrement_asymétrique.png "Chiffrement asymétrique")
+
+#### Exemple SSH
+![Schéma SSH](img/SSH.gif "Schéma SSH")
 
 ### Autres types de chiffrement
 
